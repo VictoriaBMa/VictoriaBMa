@@ -1,4 +1,4 @@
-# GitHub Profile README — черновик для профиля
+# GitHub Profile README 
 
 <!--
   КАК ИСПОЛЬЗОВАТЬ:
